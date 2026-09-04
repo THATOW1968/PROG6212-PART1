@@ -92,7 +92,7 @@ VALUES
 ('Walking', 'Community walking events'),
 ('Cycling', 'Road cycling events'),
 ('Charity', 'Events organised to support a charity');
-
+--inserting event
 INSERT INTO Event
 (OrganizerID, EventName, EventDate, Location, Description, EntryFee, Status)
 VALUES
