@@ -2,7 +2,7 @@
 CREATE DATABASE RaceDay;
 
 USE RaceDay;
-
+--creating a table for users
 CREATE TABLE Users
 (
     UserID INT IDENTITY(1,1) PRIMARY KEY,
