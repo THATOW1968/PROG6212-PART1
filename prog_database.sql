@@ -125,7 +125,7 @@ INSERT INTO Results
 VALUES
 (1, '00:52:30', 5, 'Finished'),
 (2, '00:58:15', 12, 'Finished');
-
+--selecting all
 SELECT * FROM Users;
 SELECT * FROM Event;
 SELECT * FROM Categories;
