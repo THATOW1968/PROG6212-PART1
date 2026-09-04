@@ -27,7 +27,7 @@ CREATE TABLE Event
 
     FOREIGN KEY (OrganizerID) REFERENCES Users(UserID)
 );
-
+--creating a table for categories
 CREATE TABLE Categories
 (
     CategoryID INT IDENTITY(1,1) PRIMARY KEY,
