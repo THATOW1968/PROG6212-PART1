@@ -62,6 +62,7 @@ CREATE TABLE Enrollments
     UNIQUE (EventID, ParticipantID)
 );
 
+--creating a table for results
 CREATE TABLE Results
 (
     ResultID INT IDENTITY(1,1) PRIMARY KEY,
