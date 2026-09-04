@@ -119,7 +119,7 @@ VALUES
 (2, 5, '2026-08-22', 'Registered'),
 (3, 3, '2026-08-23', 'Registered'),
 (4, 4, '2026-08-24', 'Registered');
-
+--inserting results
 INSERT INTO Results
 (EnrollmentID, FinishTime, Position, ResultStatus)
 VALUES
