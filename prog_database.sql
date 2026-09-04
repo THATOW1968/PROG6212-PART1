@@ -110,7 +110,7 @@ VALUES
 (3, 3),
 (4, 1),
 (4, 4);
-
+--inserting enrollments
 INSERT INTO Enrollments
 (EventID, ParticipantID, EnrollmentDate, Status)
 VALUES
