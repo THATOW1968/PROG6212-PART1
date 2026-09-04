@@ -47,6 +47,7 @@ CREATE TABLE EventCategories
     FOREIGN KEY (CategoryID) REFERENCES Categories(CategoryID)
 );
 
+--creating a table for enrollments
 CREATE TABLE Enrollments
 (
     EnrollmentID INT IDENTITY(1,1) PRIMARY KEY,
