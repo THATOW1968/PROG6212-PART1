@@ -84,6 +84,7 @@ VALUES
 ('Naledi', 'Mokoena', 'naledi@email.com', 'Naledi123', 'Participant'),
 ('Tshepo', 'Nkosi', 'tshepo@email.com', 'Tshepo123', 'Participant');
 
+--inserting categories
 INSERT INTO Categories
 (CategoryName, Description)
 VALUES
