@@ -74,6 +74,7 @@ CREATE TABLE Results
     FOREIGN KEY (EnrollmentID) REFERENCES Enrollments(EnrollmentID)
 );
 
+--inserting users
 INSERT INTO Users 
 (FirstName, LastName, Email, Password, Role)
 VALUES
