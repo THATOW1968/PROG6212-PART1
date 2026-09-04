@@ -100,7 +100,7 @@ VALUES
 ('1', 'Soweto Community Walk', '2026-10-17', 'Soweto', 'A community walking event for all ages.', 80.00, 'Upcoming'),
 ('2', 'Cape Town Cycle Challenge', '2026-11-01', 'Cape Town', 'A road cycling event around Cape Town.', 250.00, 'Upcoming'),
 ('2', 'Durban Charity Run', '2026-11-15', 'Durban', 'A charity running event supporting local communities.', 120.00, 'Upcoming');
-
+--inserting eventcategories
 INSERT INTO EventCategories
 (EventID, CategoryID)
 VALUES
