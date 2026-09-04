@@ -13,6 +13,7 @@ CREATE TABLE Users
     Role VARCHAR(20) NOT NULL
 );
 
+--creating a table for event
 CREATE TABLE Event
 (
     EventID INT IDENTITY(1,1) PRIMARY KEY,
