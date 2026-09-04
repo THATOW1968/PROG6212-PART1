@@ -1,5 +1,4 @@
 # PROG6212-PART1
-Of course. You can use these in your presentation or assignment:
 
 Brief Description of the RaceDay System
 
