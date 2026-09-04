@@ -35,6 +35,7 @@ CREATE TABLE Categories
     Description VARCHAR(255)
 );
 
+--creating a table for event categories
 CREATE TABLE EventCategories
 (
     EventID INT NOT NULL,
